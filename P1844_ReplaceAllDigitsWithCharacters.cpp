@@ -25,7 +25,6 @@ public:
         char c=a+(b-'0');
         return string(1, c);
     }
-
     string replaceDigits(string s) {
         int n=s.length();
         string res="";
