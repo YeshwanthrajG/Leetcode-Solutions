@@ -22,7 +22,6 @@ class NumberofWaystoSplitArray {
         int result=0;
         for(int i:nums)
             right+=i;
-
         for(int i=0;i<n-1;i++)
         {
             left+=nums[i];
