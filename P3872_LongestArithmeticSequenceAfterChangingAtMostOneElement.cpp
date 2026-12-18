@@ -51,8 +51,6 @@ public:
                 res = max(res, curr);
             }
         }
-        // res=max(res, right[1]+1);
-        // res=max(res, left[n-2]+1);
         return min(n, res);
     }
 };
