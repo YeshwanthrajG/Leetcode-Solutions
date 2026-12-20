@@ -3,8 +3,7 @@ Problem ID : 2124
 
 Problem : Check if All A's Appears Before All B's
 
-Statement : Given a string s consisting of only the characters 'a' and 'b', 
-return true if every 'a' appears before every 'b' in the string. Otherwise, return false.
+Statement : Given a string s consisting of only the characters 'a' and 'b', return true if every 'a' appears before every 'b' in the string. Otherwise, return false.
 */
 
 /* Problem Link
