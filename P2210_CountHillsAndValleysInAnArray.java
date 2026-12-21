@@ -3,8 +3,7 @@ Problem ID : 2210
 
 Problem : Count Hills and Valleys in an Array
 
-Statement : You are given a 0-indexed integer array nums. An index i is part of a hill in nums if the closest non-equal 
-neighbors of i are smaller than nums[i]. Similarly, an index i is part of a valley in nums if the closest non-equal 
+Statement : You are given a 0-indexed integer array nums. An index i is part of a hill in nums if the closest non-equal neighbors of i are smaller than nums[i]. Similarly, an index i is part of a valley in nums if the closest non-equal 
 neighbors of i are larger than nums[i]. Adjacent indices i and j are part of the same hill or valley if nums[i] == nums[j].
 
 Note that for an index to be part of a hill or valley, it must have a non-equal neighbor on both the left and 
