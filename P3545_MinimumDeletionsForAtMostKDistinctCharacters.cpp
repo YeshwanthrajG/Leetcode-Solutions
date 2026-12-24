@@ -29,7 +29,6 @@ public:
         int remove = max(0, (int)f.size() - k);
         int tot = 0;
         for (int i = 0; i < remove; i++) tot += f[i];
-
         return tot;
     }
 };
