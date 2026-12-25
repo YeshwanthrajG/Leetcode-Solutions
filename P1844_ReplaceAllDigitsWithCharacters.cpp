@@ -7,8 +7,7 @@ Statement : You are given a 0-indexed string s that has lowercase English letter
 
 You must perform an operation shift(c, x), where c is a character and x is a digit, that returns the xth character after c.
 
-For example, shift('a', 5) = 'f' and shift('x', 0) = 'x'.
-For every odd index i, you want to replace the digit s[i] with the result of the shift(s[i-1], s[i]) operation.
+For example, shift('a', 5) = 'f' and shift('x', 0) = 'x'. For every odd index i, you want to replace the digit s[i] with the result of the shift(s[i-1], s[i]) operation.
 
 Return s after replacing all digits. It is guaranteed that shift(s[i-1], s[i]) will never exceed 'z'.
 
