@@ -7,7 +7,6 @@ Statement : You are given an integer timer representing the remaining time (in s
 signal.
 
 The signal follows these rules:
-
 If timer == 0, the signal is "Green"
 If timer == 30, the signal is "Orange"
 If 30 < timer <= 90, the signal is "Red"
